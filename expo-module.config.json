@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["ExpoHotspotModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.hotspot.ExpoHotspotModule"]
+  }
+}
